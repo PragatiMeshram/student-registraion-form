@@ -79,13 +79,15 @@ function createTable(arr){
            <td>
               <button class="btn btn-sm btn-info"
               data-std-id="${std.stdId}"
-              onclick="onEdit(this)">Edit</button>
+              onclick="onEdit(this)">
+              <i class="fa-solid fa-pen-to-square"></i></button>
            </td>
 
            <td>
               <button class="btn btn-sm btn-danger"
               data-id="${std.stdId}" 
-              onclick="onRemove(this)">Remove</button>
+              onclick="onRemove(this)">
+              <i class="fa-solid fa-trash"></i></button>
            </td>
            </tr>
            `;
